@@ -14,7 +14,7 @@ android.minapi = 21
 android.ndk = 25b
 android.sdk = 33
 android.build_tools = 33.0.2
-android.archs = arm64-v8a,armeabi-v7a
+android.archs = arm64-v8a
 android.accept_sdk_license = True
 p4a.branch = master
 
