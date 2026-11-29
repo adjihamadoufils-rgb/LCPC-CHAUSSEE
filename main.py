@@ -118,8 +118,8 @@ class ProjetScreen(Screen):
         titre("1. Entreprise")
         self.ent_nom = champ("Nom entreprise * ex: LCPC CHAUSSEE"); self.ent_tel = champ("Tél entreprise"); self.ent_email = champ("E-mail entreprise"); self.ent_adresse = champ("Adresse entreprise")
         titre("2. Logo entreprise - Galerie")
-        self.logo_preview = Image(source="logo.png", size_hint_y=None, height=dp(120), allow_stretch=True, keep_ratio=True); lay.add_widget(self.logo_preview)
-        self.ent_logo = champ("Fichier logo"); self.ent_logo.text = "logo.png"
+        self.logo_preview = Image(source="logo", size_hint_y=None, height=dp(120), allow_stretch=True, keep_ratio=True); lay.add_widget(self.logo_preview)
+        self.ent_logo = champ("Fichier logo"); self.ent_logo.text = "logo"
         b = Button(text="🖼️ Choisir logo depuis Galerie", background_normal='', background_color=BLEU, color=BLANC, size_hint_y=None, height=dp(50)); b.bind(on_press=self.choisir_logo); lay.add_widget(b)
         titre("3. Projet")
         self.projet = champ("Nom projet *"); self.localisation = champ("Localisation projet *"); self.maitre = champ("Maître d'ouvrage")
