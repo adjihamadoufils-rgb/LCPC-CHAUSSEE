@@ -19,6 +19,12 @@ jobs:
         with:
           python-version: '3.10'
 
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
       - name: Cache Buildozer
         uses: actions/cache@v4
         with:
@@ -47,6 +53,8 @@ jobs:
           else
             grep -v "^# " build.log | tail -n 50
           fi
+          echo "=== Cause Gradle ==="
+          grep -n -A12 "What went wrong" build.log | head -n 40
           echo "=== Lignes d'erreur ==="
           grep -n -i -E "error|failed|not found|exception" build.log | grep -v -i "test_" | tail -n 40
 
