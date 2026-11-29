@@ -5,7 +5,7 @@ package.domain = org.lcpc.chaussee
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
-requirements = python3,kivy==2.3.0,kivymd==1.2.0,pillow
+requirements = python3,kivy==2.3.0,kivymd==1.2.0
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET
